@@ -1,0 +1,28 @@
+# Unreal build artifacts
+Binaries/
+Intermediate/
+DerivedDataCache/
+Saved/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.sln
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.pdb
+*.exp
+*.lib
+*.obj
+*.dll.response
