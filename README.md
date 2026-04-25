@@ -11,6 +11,8 @@ This is my take on the 2-texture optimization workflow discussed by [Threat Inte
 
 ![Plugin preview](Docs/preview.png)
 
+> *Texture memory footprint reduced by 20%.*
+
 ---
 
 ## Overview
